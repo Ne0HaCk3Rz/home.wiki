@@ -32,6 +32,7 @@ Video Blogs
 * [David Bombal](https://www.youtube.com/@davidbombal/videos)
 * [Shawn Ryan Videos](https://www.youtube.com/@ShawnRyanShowOfficial/videos)
 * [Network Chuck Videos](https://www.youtube.com/@NetworkChuck/videos)
+* [Info Con Videos](https://infocon.org/documentaries/Hacking%20Documentaries/)
 
 Education
 * [Ne0HaCk3Rz ebooks](https://github.com/Ne0HaCk3Rz/ebooks)
