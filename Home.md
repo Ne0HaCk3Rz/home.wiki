@@ -23,3 +23,6 @@ Video Blogs
 * [David Bombal](https://www.youtube.com/@davidbombal/videos)
 * [Shawn Ryan Videos](https://www.youtube.com/@ShawnRyanShowOfficial/videos)
 * [Network Chuck Videos](https://www.youtube.com/@NetworkChuck/videos)
+
+Education
+* [Kali Offsec Library](https://portal.offsec.com/library/all?mySubscriptionsFlag=false&sortBy=createdAt%3Adesc)
