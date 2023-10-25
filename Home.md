@@ -15,5 +15,5 @@ Projects:
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
 
 Video Blogs
-* [Shawn Ryan Show](https://www.youtube.com/@ShawnRyanShowOfficial)
+* [Shawn Ryan Videos](https://www.youtube.com/@ShawnRyanShowOfficial/videos)
 * [Network Chuck Videos](https://www.youtube.com/@NetworkChuck/videos)
