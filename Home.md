@@ -43,3 +43,6 @@ Education
 Hardware
 * [Zima Board](https://www.zimaboard.com/)
 * [Samurai Server - Bitcoin](https://samouraiwallet.com/dojo)
+
+Forums
+* [Defcon Forums](https://forum.defcon.org/)
