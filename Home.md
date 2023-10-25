@@ -9,6 +9,7 @@ Distros:
 * [Parrot Security Linux](https://www.parrotsec.org/)
 * [Tails](https://tails.net/)
 * [ProxMox ISO - Build Your Home Cloud](https://www.proxmox.com/en/downloads)
+  1. [Prox Mox Setup Video](https://www.youtube.com/watch?v=L5rbMR54z7U)
 
 OSINT
 * [True Search](https://www.truepeoplesearch.com/)
