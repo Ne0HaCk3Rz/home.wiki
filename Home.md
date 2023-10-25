@@ -11,6 +11,9 @@ Distros:
 OSINT
 * [True Search](https://www.truepeoplesearch.com/)
 
+Crypto:
+[Umbrel Bitcoin & Lightning Server](https://github.com/getumbrel/umbrel)
+
 Projects:
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
 
