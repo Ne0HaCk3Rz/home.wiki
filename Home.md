@@ -5,8 +5,10 @@ Welcome to the Ne0HaCk3Rz wiki!
 
 Distros:
 * [Parrot Security Linux](https://www.parrotsec.org/)
-* [Pwnagotchi How to](https://pwnagotchi.ai/)
 * [Tails](https://tails.net/)
 
 OSINT
 * [True Search](https://www.truepeoplesearch.com/)
+
+Projects:
+* [Pwnagotchi How to](https://pwnagotchi.ai/)
