@@ -16,3 +16,4 @@ Projects:
 
 Video Blogs
 * [Shawn Ryan Show](https://www.youtube.com/@ShawnRyanShowOfficial)
+* [Network Chuck Videos](https://www.youtube.com/@NetworkChuck/videos)
