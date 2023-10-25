@@ -30,5 +30,4 @@ Education
 * [Kali Offsec Library](https://portal.offsec.com/library/all?mySubscriptionsFlag=false&sortBy=createdAt%3Adesc)
 
 Hardware
-[Zima Board]
-* (https://www.zimaboard.com/)
+* [Zima Board](https://www.zimaboard.com/)
