@@ -15,6 +15,6 @@ Projects:
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
 
 Video Blogs
-[David Bombal](https://www.youtube.com/@davidbombal/videos)
+* [David Bombal](https://www.youtube.com/@davidbombal/videos)
 * [Shawn Ryan Videos](https://www.youtube.com/@ShawnRyanShowOfficial/videos)
 * [Network Chuck Videos](https://www.youtube.com/@NetworkChuck/videos)
