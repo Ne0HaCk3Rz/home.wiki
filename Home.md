@@ -15,6 +15,8 @@ OSINT
 Crypto:
 * [Umbrel Bitcoin & Lightning Server](https://github.com/getumbrel/umbrel)
 * [Buy a Bitcoin Azteco Voucher Online - No KYC](https://azte.co/buy/online-stores?country=USA)
+* [Guarda Wallet ](https://guarda.com/download/)
+* [Trezor Safe 3 Hardware Wallet](https://trezor.io/trezor-safe-3)
 
 Projects:
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
