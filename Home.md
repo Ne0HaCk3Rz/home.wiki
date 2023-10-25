@@ -26,4 +26,5 @@ Video Blogs
 * [Network Chuck Videos](https://www.youtube.com/@NetworkChuck/videos)
 
 Education
+[\Ne0HaCk3Rz ebooks](https://github.com/Ne0HaCk3Rz/ebooks)
 * [Kali Offsec Library](https://portal.offsec.com/library/all?mySubscriptionsFlag=false&sortBy=createdAt%3Adesc)
