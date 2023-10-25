@@ -18,6 +18,7 @@ Crypto:
 
 Projects:
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
+* [Buy a Flipper Zero](https://shop.flipperzero.one/)
 
 Video Blogs
 * [David Bombal](https://www.youtube.com/@davidbombal/videos)
