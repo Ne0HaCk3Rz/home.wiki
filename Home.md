@@ -5,6 +5,7 @@ Communications:
 * [Team Main Video P2P Chat](https://p2p.chat/34hz01OtAQC/ne0hack3rz)
 
 Distros:
+* [Kali Linux](https://www.kali.org/)
 * [Parrot Security Linux](https://www.parrotsec.org/)
 * [Tails](https://tails.net/)
 * [ProxMox ISO - Build Your Home Cloud](https://www.proxmox.com/en/downloads)
