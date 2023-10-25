@@ -2,8 +2,11 @@ Welcome to the Ne0HaCk3Rz wiki!
 # Tools
 * [P2P Chat- Setup a Meeting](https://p2p.chat/)
 * [Team Main Video P2P Chat](https://p2p.chat/34hz01OtAQC/ne0hack3rz)
+
+Distros:
 * [Parrot Security Linux](https://www.parrotsec.org/)
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
+[Tails](https://tails.net/)
 
 OSINT
 * [True Search](https://www.truepeoplesearch.com/)
