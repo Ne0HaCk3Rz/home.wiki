@@ -4,6 +4,7 @@ Communications:
 * [P2P Chat- Setup a Meeting](https://p2p.chat/)
 * [Team Main Video P2P Chat](https://p2p.chat/34hz01OtAQC/ne0hack3rz)
 
+
 Server Builds
 * [iRedmail Email Server](https://www.iredmail.org/)
 
@@ -36,6 +37,7 @@ Education
 * [Ne0HaCk3Rz ebooks](https://github.com/Ne0HaCk3Rz/ebooks)
 * [Kali Offsec Library](https://portal.offsec.com/library/all?mySubscriptionsFlag=false&sortBy=createdAt%3Adesc)
 * [NIST Framework](https://csrc.nist.gov/projects/risk-management/about-rmf)
+* [OSWAP](https://owasp.org/www-project-top-ten/)
 
 Hardware
 * [Zima Board](https://www.zimaboard.com/)
