@@ -31,4 +31,4 @@ Education
 
 Hardware
 * [Zima Board](https://www.zimaboard.com/)
-[Samurai Server - Bitcoin](https://samouraiwallet.com/dojo)
+* [Samurai Server - Bitcoin](https://samouraiwallet.com/dojo)
