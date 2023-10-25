@@ -38,6 +38,7 @@ Education
 * [Kali Offsec Library](https://portal.offsec.com/library/all?mySubscriptionsFlag=false&sortBy=createdAt%3Adesc)
 * [NIST Framework](https://csrc.nist.gov/projects/risk-management/about-rmf)
 * [OSWAP](https://owasp.org/www-project-top-ten/)
+* [NIST RISKS & THREATS](https://www.nist.gov/itl/smallbusinesscyber/cybersecurity-basics/cybersecurity-risks)
 
 Hardware
 * [Zima Board](https://www.zimaboard.com/)
