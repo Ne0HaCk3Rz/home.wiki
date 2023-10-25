@@ -12,8 +12,8 @@ OSINT
 * [True Search](https://www.truepeoplesearch.com/)
 
 Crypto:
-[Umbrel Bitcoin & Lightning Server](https://github.com/getumbrel/umbrel)
-
+* [Umbrel Bitcoin & Lightning Server](https://github.com/getumbrel/umbrel)
+* [Buy a Bitcoin Azteco Voucher Online - No KYC](https://azte.co/buy/online-stores?country=USA)
 Projects:
 * [Pwnagotchi How to](https://pwnagotchi.ai/)
 
